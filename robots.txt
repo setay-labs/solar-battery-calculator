@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://setaylabs.org/solar-battery-calculator/sitemap.xml
